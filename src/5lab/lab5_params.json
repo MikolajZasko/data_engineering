@@ -1,1 +1,12 @@
-{"original_frequency": "D", "target_frequency": "W", "downsample_periods": 4, "downsample_units": "d", "upsample_periods": 1, "upsample_units": "h", "interpolation": "linear", "interpolation_order": null, "sensors_periods": 1, "sensors_units": "h"}
+{
+    "original_frequency": "D",
+    "target_frequency": "W",
+    "downsample_periods": 4,
+    "downsample_units": "d",
+    "upsample_periods": 1,
+    "upsample_units": "h",
+    "interpolation": "linear",
+    "interpolation_order": null,
+    "sensors_periods": 1,
+    "sensors_units": "h"
+}
